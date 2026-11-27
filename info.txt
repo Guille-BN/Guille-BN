@@ -1,0 +1,28 @@
+# Lines on the right side of the profile card.
+#   Key: value      a normal line
+#   (blank line)    an empty line
+#   == Title        a section divider
+# Lines starting with "#" are ignored. The first line below is the card's title.
+# Commit this file and GitHub rebuilds the card automatically.
+
+guillermo@baltazar
+
+Kernel: Backend & Cloud Engineering
+
+Languages.Programming: Java, Python, TypeScript, C++, SQL
+Languages.Computer: HTML, CSS, JSON, LaTeX
+Languages.Real: Spanish, English, German, Italian
+
+Frameworks.Backend: Spring Boot, Node.js, Prisma ORM
+Frameworks.Frontend: React, React Native, Expo
+Cloud: AWS (RDS, S3), Oracle Cloud (OCI), Firebase
+Databases: Oracle DB, PostgreSQL, MySQL, Firestore
+
+Tools: Git, GitHub, Linux, Unity
+Practices: REST APIs, Agile/Scrum, Unit Testing
+Architecture: C4 diagrams, ADRs
+
+== Contact
+Email: guillermo.baltazar28@gmail.com
+LinkedIn: guillermo-baltazar
+GitHub: Guille-BN
